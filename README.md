@@ -34,8 +34,6 @@ Objetivo de hoje:
   uma botnet. Atinge o principio da disponibilidade, fazendo com que um ou mais serviços não fiquem disponíveis para quem precisa usá-los. Uma forma de se defender é tendo formas de atrasar ou impedir uma máquina de fazer múltiplas requests em um curto período de tempo.
 - On-Path Attacks. Conheci há muitos anos atrás o MITM quando ainda era adolescente, o nome sempre achei muito dahora, bem fantasioso. Você estar infiltrado num dispositivo, uma rede, entre outros, e capturar informações para então enviá-las ou usá-las para o propósito final. Atinge o principio da confidencialidade, uma pessoa indevida com acesso indevido. Existem diversas formas de se defender, mas também existem diversas formas de realizar esse ataque. Então de tudo um pouco é necessário para evitá-lo, é necessário boas práticas de segurança em todos sentidos.
 
-LINHA SENDO ALTERADA COMO TESTE
-
 Data: 19/12/2026
 
 Objetivo de hoje:
@@ -43,5 +41,5 @@ Objetivo de hoje:
 
 3 tipos de defesas que achei interessante e 1 tipo de ataque que cada uma evita:
 - 2FA. Evita que ataques como bruteforce de senha funcionem sozinhos pois além da senha o atacante precisaria do segundo fator, como um fingerprint, código por SMS, etc. Uso muito pois atualmente é quase impossível seus dados não vazarem uma hora ou outra.
-- OAuth. Muito prático e seguro, desde que a conta que vc esteja usando para o OAuth esteja segura. Evita um MITM, pois não tem informação sensível para captura num login usando OAuth.
+- OAuth. Muito prático e seguro, desde que a conta que vc esteja usando para o OAuth esteja segura. Evita a sua senha de vazar caso o site q vc usou o OAuth seja vitima de um data leak.
 - InPrivate. Usar a guia anônima e evitar que sites criem cookies, salves suas senhas, etc. Isso evita pessoas que tem acesso ao mesmo dispositivo que você facilmente coletem suas informações, evitando um possível ataque por Engenharia Social.
