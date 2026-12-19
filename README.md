@@ -26,9 +26,11 @@ Data: 18/12/2026
 
 Objetivo de hoje:
 - Aprender o básico sobre ataques cibernéticos, incluindo tipos de ataques e o que cada um faz.
+- Instalar o git no pc e fazer o commit pelo PowerShell, editando o README pelo Notepad++
 
 3 Tipos de ataques que acho interessante:
 - Ataque usando engenharia social. Pode ser visto como algo que um amador faria por falta de habilidade técnica, mas pelo contrário, uma pessoa com experiência na área sabe as vulnerabilidades mais comuns nas práticas de segurança, e algo que seria desafiador ou impossível de forma remota, se torna fácil através de uma simples conversa. Aqui o foco normalmente é explorar a confiança e atingir a confidencialidade através de terceiros. A forma de se defender é principalmente tendo boas práticas de segurança e um treinamento adequado para os funcionários.
 - DoS. Eu não sabia que existia diferenciação entre DDoS e DoS, eu aprendi que DDoS implica uma forma coordenada de DoS, com múltiplas fontes atacando, por exemplo
   uma botnet. Atinge o principio da disponibilidade, fazendo com que um ou mais serviços não fiquem disponíveis para quem precisa usá-los. Uma forma de se defender é tendo formas de atrasar ou impedir uma máquina de fazer múltiplas requests em um curto período de tempo.
 - On-Path Attacks. Conheci há muitos anos atrás o MITM quando ainda era adolescente, o nome sempre achei muito dahora, bem fantasioso. Você estar infiltrado num dispositivo, uma rede, entre outros, e capturar informações para então enviá-las ou usá-las para o propósito final. Atinge o principio da confidencialidade, uma pessoa indevida com acesso indevido. Existem diversas formas de se defender, mas também existem diversas formas de realizar esse ataque. Então de tudo um pouco é necessário para evitá-lo, é necessário boas práticas de segurança em todos sentidos.
+
