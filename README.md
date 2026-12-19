@@ -34,3 +34,4 @@ Objetivo de hoje:
   uma botnet. Atinge o principio da disponibilidade, fazendo com que um ou mais serviços não fiquem disponíveis para quem precisa usá-los. Uma forma de se defender é tendo formas de atrasar ou impedir uma máquina de fazer múltiplas requests em um curto período de tempo.
 - On-Path Attacks. Conheci há muitos anos atrás o MITM quando ainda era adolescente, o nome sempre achei muito dahora, bem fantasioso. Você estar infiltrado num dispositivo, uma rede, entre outros, e capturar informações para então enviá-las ou usá-las para o propósito final. Atinge o principio da confidencialidade, uma pessoa indevida com acesso indevido. Existem diversas formas de se defender, mas também existem diversas formas de realizar esse ataque. Então de tudo um pouco é necessário para evitá-lo, é necessário boas práticas de segurança em todos sentidos.
 
+LINHA SENDO ALTERADA COMO TESTE
